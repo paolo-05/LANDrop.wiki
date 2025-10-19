@@ -59,8 +59,8 @@ On your computer:
 
 ## Next Steps
 
-- Learn about [Upload Files](Upload-Files.md) in detail
-- Configure [Settings](Settings-Guide.md) for your needs
-- Troubleshoot [Common Issues](Common-Issues.md) if needed
+- Learn about [Upload Files](https://github.com/paolo-05/LANDrop/wiki/Upload-Files) in detail
+- Configure [Settings](https://github.com/paolo-05/LANDrop/wiki/Settings-Guide) for your needs
+- Troubleshoot [Common Issues](https://github.com/paolo-05/LANDrop/wiki/Common-Issues) if needed
 
 **Need more help?** Visit [landrop.bianchessipaolo.works](https://landrop.bianchessipaolo.works)

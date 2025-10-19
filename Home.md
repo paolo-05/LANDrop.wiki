@@ -6,27 +6,26 @@ LANDrop is a fast and secure file transfer tool that works entirely on your loca
 
 ### Getting Started
 
-- [Installation](Installation.md) - Download and install LANDrop
-- [Quick Start Guide](Quick-Start-Guide.md) - Get up and running in 5 minutes
-- [First Time Setup](First-Time-Setup.md) - Configure LANDrop for your needs
+- [Installation](https://github.com/paolo-05/LANDrop/wiki/Installation) - Download and install LANDrop
+- [Quick Start Guide](https://github.com/paolo-05/LANDrop/wiki/Quick-Start-Guide) - Get up and running in 5 minutes
+- [First Time Setup](https://github.com/paolo-05/LANDrop/wiki/First-Time-Setup) - Configure LANDrop for your needs
 
 ### Features
 
-- [Upload Files](Upload-Files.md) - Send files from any device to your computer
-- [Download Files](Download-Files.md) - Browse and download files from your computer
-- [WebRTC Transfer](WebRTC-Transfer.md) - Peer-to-peer file transfers
-- [QR Code Connection](QR-Code-Connection.md) - Quick connect with mobile devices
+- [Upload Files](https://github.com/paolo-05/LANDrop/wiki/Upload-Files) - Send files from any device to your computer
+- [Download Files](https://github.com/paolo-05/LANDrop/wiki/Download-Files) - Browse and download files from your computer
+- <b><u>WebRTC Transfer</u></b> Peer-to-peer file transfers
+- <b><u>QR Code Connection </u></b> - Quick connect with mobile devices
 
 ### Configuration
 
-- [Settings Guide](Settings-Guide.md) - Configure ports, folders, and preferences
-- [Network Setup](Network-Setup.md) - Ensure proper network configuration
-- [Security](Security.md) - Understand LANDrop's security model
+- [Settings Guide](https://github.com/paolo-05/LANDrop/wiki/Settings-Guide) - Configure ports, folders, and preferences
+- [Security](https://github.com/paolo-05/LANDrop/wiki/Security) - Understand LANDrop's security model
 
 ### Troubleshooting
 
-- [Common Issues](Common-Issues.md) - Solutions to frequent problems
-- [FAQ](FAQ.md) - Frequently asked questions
+- [Common Issues](https://github.com/paolo-05/LANDrop/wiki/Common-Issues) - Solutions to frequent problems
+- [FAQ](https://github.com/paolo-05/LANDrop/wiki/FAQ) - Frequently asked questions
 
 ## 🚀 Key Features
 

@@ -252,4 +252,4 @@ Found a vulnerability?
 
 ---
 
-**Related:** [Network Setup](Network-Setup.md) | [Common Issues](Common-Issues.md) | [FAQ](FAQ.md)
+**Related:** [Common Issues](https://github.com/paolo-05/LANDrop/wiki/Common-Issues) | [FAQ](https://github.com/paolo-05/LANDrop/wiki/FAQ)

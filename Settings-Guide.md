@@ -204,4 +204,4 @@ To start fresh:
 
 ---
 
-**Related:** [First Time Setup](First-Time-Setup.md) | [Security](Security.md) | [Network Setup](Network-Setup.md)
+**Related:** [First Time Setup](https://github.com/paolo-05/LANDrop/wiki/First-Time-Setup) | [Security](https://github.com/paolo-05/LANDrop/wiki/Security)

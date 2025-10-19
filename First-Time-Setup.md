@@ -73,4 +73,4 @@ After setup:
 - Your QR code is ready to scan
 - Server is running and ready for connections
 
-Learn more about [Settings](Settings-Guide.md) to customize further.
+Learn more about [Settings](https://github.com/paolo-05/LANDrop/wiki/Settings-Guide) to customize further.

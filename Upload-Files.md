@@ -58,7 +58,7 @@ During upload, you'll see:
 Uploaded files are saved to your **Upload Folder**:
 
 - Default location: `./uploads`
-- Configurable in [Settings](Settings-Guide.md)
+- Configurable in [Settings](https://github.com/paolo-05/LANDrop/wiki/Settings-Guide)
 - Access by clicking **"Open Uploads Folder"** in the desktop app
 
 ## File Management
@@ -87,8 +87,7 @@ Uploaded files are saved to your **Upload Folder**:
 
 💡 **Keep the browser tab open** during upload  
 💡 **Stay on the same network** as the computer  
-💡 **Large files?** WebRTC is automatically used for better performance  
-💡 **Connection issues?** Check [Network Setup](Network-Setup.md)
+💡 **Large files?** WebRTC is automatically used for better performance
 
 ## Notifications
 
@@ -105,7 +104,7 @@ If enabled in settings:
 - Ensure both devices are on the same network
 - Check firewall isn't blocking the connection
 - Try refreshing the web page
-- See [Common Issues](Common-Issues.md) for more help
+- See [Common Issues](https://github.com/paolo-05/LANDrop/wiki/Common-Issues) for more help
 
 **Slow uploads?**
 
@@ -115,4 +114,4 @@ If enabled in settings:
 
 ---
 
-**Related:** [Download Files](Download-Files.md) | [Settings Guide](Settings-Guide.md)
+**Related:** [Download Files](https://github.com/paolo-05/LANDrop/wiki/Download-Files) | [Settings Guide](https://github.com/paolo-05/LANDrop/wiki/Settings-Guide)

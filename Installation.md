@@ -331,10 +331,10 @@ sudo pacman -S libxcursor libxrandr libxinerama libxi mesa
 
 After installing:
 
-1. **Read:** [First-Time Setup](First-Time-Setup.md)
-2. **Quick Start:** [Upload Files](Upload-Files.md)
-3. **Enable downloads:** [Settings Guide](Settings-Guide.md)
+1. **Read:** [First-Time Setup](https://github.com/paolo-05/LANDrop/wiki/First-Time-Setup)
+2. **Quick Start:** [Upload Files](https://github.com/paolo-05/LANDrop/wiki/Upload-Files)
+3. **Enable downloads:** [Settings Guide](https://github.com/paolo-05/LANDrop/wiki/Settings-Guide)
 
 ---
 
-**Need help?** Check [Common Issues](Common-Issues.md) or [FAQ](FAQ.md)
+**Need help?** Check [Common Issues](https://github.com/paolo-05/LANDrop/wiki/Common-Issues) or [FAQ](https://github.com/paolo-05/LANDrop/wiki/FAQ)

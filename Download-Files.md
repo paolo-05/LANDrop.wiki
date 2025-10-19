@@ -131,7 +131,7 @@ Only user files are shown for a cleaner experience.
 - Ensure stable network connection
 - Check browser's download settings
 - Try a different browser
-- See [Common Issues](Common-Issues.md)
+- See [Common Issues](https://github.com/paolo-05/LANDrop/wiki/Common-Issues)
 
 **Permission errors?**
 
@@ -140,4 +140,4 @@ Only user files are shown for a cleaner experience.
 
 ---
 
-**Related:** [Upload Files](Upload-Files.md) | [Security](Security.md) | [Settings Guide](Settings-Guide.md)
+**Related:** [Upload Files](https://github.com/paolo-05/LANDrop/wiki/Upload-Files) | [Security](https://github.com/paolo-05/LANDrop/wiki/Security) | [Settings Guide](https://github.com/paolo-05/LANDrop/wiki/Settings-Guide)

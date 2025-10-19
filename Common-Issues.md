@@ -140,7 +140,7 @@ Quick solutions to frequently encountered problems.
 1. Close all LANDrop windows
 2. Restart LANDrop with admin/sudo privileges
 3. Check folder permissions
-4. Delete preferences file and reconfigure (see [Settings Guide](Settings-Guide.md))
+4. Delete preferences file and reconfigure (see [Settings Guide](https://github.com/paolo-05/LANDrop/wiki/Settings-Guide))
 
 ### Settings Keep Resetting
 
@@ -250,4 +250,4 @@ If LANDrop isn't working, alternatives:
 
 ---
 
-**Related:** [FAQ](FAQ.md) | [Network Setup](Network-Setup.md) | [Settings Guide](Settings-Guide.md)
+**Related:** [FAQ](https://github.com/paolo-05/LANDrop/wiki/FAQ) | [Settings Guide](https://github.com/paolo-05/LANDrop/wiki/Settings-Guide)

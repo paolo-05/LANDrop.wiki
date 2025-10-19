@@ -30,7 +30,7 @@ Try these steps:
 2. Restart LANDrop application
 3. Refresh the web browser
 4. Try entering the IP address manually instead of scanning QR code
-5. See [Common Issues](Common-Issues.md) for detailed troubleshooting
+5. See [Common Issues](https://github.com/paolo-05/LANDrop/wiki/Common-Issues) for detailed troubleshooting
 
 ### Which port should I use?
 
@@ -147,7 +147,7 @@ Files are stored in your configured folders:
 - **Uploads:** Default is `./uploads` in LANDrop directory
 - **Shared:** Default is `./shared` in LANDrop directory
 
-Change these in [Settings](Settings-Guide.md).
+Change these in [Settings](https://github.com/paolo-05/LANDrop/wiki/Settings-Guide).
 
 ### Can I run multiple instances?
 
@@ -175,7 +175,7 @@ This means:
 - Wrong IP address or port
 - Devices aren't on same network
 
-See [Common Issues](Common-Issues.md) for solutions.
+See [Common Issues](https://github.com/paolo-05/LANDrop/wiki/Common-Issues) for solutions.
 
 ### Files upload but don't appear?
 
@@ -203,11 +203,11 @@ No, your settings are preserved across updates.
 
 ## Still Have Questions?
 
-- Check [Common Issues](Common-Issues.md) for troubleshooting
+- Check [Common Issues](https://github.com/paolo-05/LANDrop/wiki/Common-Issues) for troubleshooting
 - Visit the [official website](https://landrop.bianchessipaolo.works)
 - Report bugs on [GitHub](https://github.com/paolo-05/LANDrop/issues)
 - Review other wiki pages for detailed guides
 
 ---
 
-**Related:** [Quick Start Guide](Quick-Start-Guide.md) | [Common Issues](Common-Issues.md) | [Security](Security.md)
+**Related:** [Quick Start Guide](https://github.com/paolo-05/LANDrop/wiki/Quick-Start-Guide) | [Common Issues](https://github.com/paolo-05/LANDrop/wiki/Common-Issues) | [Security](https://github.com/paolo-05/LANDrop/wiki/Security)
