@@ -39,7 +39,7 @@ LANDrop is a fast and secure file transfer tool that works entirely on your loca
 
 ## 🔗 Quick Links
 
-- 🌐 [Official Website](https://landrop.bianchessipaolo.works)
+- 🌐 [Official Website](https://landrop.paolobianchessi.dev)
 - 💻 [GitHub Repository](https://github.com/paolo-05/LANDrop)
 - 🐛 [Report Issues](https://github.com/paolo-05/LANDrop/issues)
 - 📖 [Release Notes](https://github.com/paolo-05/LANDrop/releases)

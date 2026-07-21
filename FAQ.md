@@ -204,7 +204,7 @@ No, your settings are preserved across updates.
 ## Still Have Questions?
 
 - Check [Common Issues](https://github.com/paolo-05/LANDrop/wiki/Common-Issues) for troubleshooting
-- Visit the [official website](https://landrop.bianchessipaolo.works)
+- Visit the [official website](https://landrop.paolobianchessi.dev)
 - Report bugs on [GitHub](https://github.com/paolo-05/LANDrop/issues)
 - Review other wiki pages for detailed guides
 

@@ -63,4 +63,4 @@ On your computer:
 - Configure [Settings](https://github.com/paolo-05/LANDrop/wiki/Settings-Guide) for your needs
 - Troubleshoot [Common Issues](https://github.com/paolo-05/LANDrop/wiki/Common-Issues) if needed
 
-**Need more help?** Visit [landrop.bianchessipaolo.works](https://landrop.bianchessipaolo.works)
+**Need more help?** Visit [landrop.paolobianchessi.dev](https://landrop.paolobianchessi.dev)
